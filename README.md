@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # AI SQL Assistant Starter Repo
 
 A full-stack starter project for an AI-powered SQL assistant.
