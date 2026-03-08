@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI SQL Assistant Starter Repo
 
 A full-stack starter project for an AI-powered SQL assistant.
@@ -97,3 +98,5 @@ Backend: `http://localhost:4000`
 - Add schema embeddings / RAG for larger databases
 - Add rate limiting and audit logs
 - Add query cost estimation and optimization hints
+=======
+
